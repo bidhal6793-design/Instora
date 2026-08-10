@@ -244,6 +244,4 @@ VITE_RAZORPAY_KEY_ID=your_razorpay_key_id
 - Optional chapter/module grouping for lecture content
 - CORS policy review for the public thumbnail bucket if direct browser uploads are introduced there
 
-## Author
 
-**Hemant** — Final-year B.Tech student, Mathematics & Computing, Delhi Technological University (DTU)
